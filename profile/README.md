@@ -1,5 +1,5 @@
 # Stravo
 
-Stravo is an independent software studio. We build practical tools that help people organize information, collaborate, and get everyday work done.
+Stravo builds B2B software for engineering and business teams. Our products improve recurring workflows within the tools teams already use.
 
 [Visit stravo.dev](https://stravo.dev/)
